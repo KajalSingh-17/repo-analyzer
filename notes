@@ -1,0 +1,29 @@
+client-side api integration
+-called by users ip 
+-no backend needed
+
+server-side api integration
+-called by backend server ip
+-backend needed 
+-more secure, more contorl over api communication, strong error handelling 
+
+
+1. User profile
+Accept either:
+- Username: KajalSingh-17
+- Profile URL: https://github.com/KajalSingh-17
+
+Both identify one profile.
+
+2. Repository
+Accept either:
+- Owner/repository: KajalSingh-17/learn-react
+- Repository URL: https://github.com/KajalSingh-17/learn-react.git
+or KajalSingh-17/learn-react is also accepted
+
+
+autocomplete search bar - 
+use debouncing to optimize / reduce the number of api calls made everytime a letter is typed
+use onfocus and blur fo better ux
+cache the result to optimize further - useRef is optimal here more than useState
+
